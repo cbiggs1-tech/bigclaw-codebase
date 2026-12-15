@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-14 10:00",
+  "date": "2026-12-15 10:00",
   "signals": [
     {
       "ticker": "AAAMI",
@@ -532,22 +532,22 @@
         "ROE -4% (negative)",
         "FCF negative ($-0.1B)",
         "gross margin 28% (thin)",
-        "outperforming XLI by 15.6%",
-        "\u26a1 VALUE OVERRIDE: +2 (35% below target)"
+        "outperforming XLI by 25.2%",
+        "\u26a1 VALUE OVERRIDE: +2 (34% below target)"
       ],
-      "price": 132.24,
-      "rsi14": 61.343335085432265,
-      "pct_above_200ma": -17.20526445292176,
+      "price": 134.02,
+      "rsi14": 61.71753714108001,
+      "pct_above_200ma": -15.890601298731438,
       "value_override": {
         "total_score": 2,
         "base_score_before": 5.0,
         "components": {
           "analyst_target": {
             "score": 2,
-            "reason": "35% below analyst target $202.36"
+            "reason": "34% below analyst target $202.36"
           }
         },
-        "summary": "\u26a1 VALUE OVERRIDE: +2 (35% below target)"
+        "summary": "\u26a1 VALUE OVERRIDE: +2 (34% below target)"
       }
     },
     {
@@ -561,27 +561,27 @@
         "fresh 50-day MA reclaim",
         "forward EPS DOWN -12% in 90d (deteriorating)",
         "revenue growth 28%",
-        "P/E improving (42.2 < 126.7)",
+        "P/E improving (42.0 < 126.1)",
         "no dividend",
         "ROE 8% (weak)",
         "FCF positive ($0.1B)",
         "gross margin 57% (wide moat)",
-        "outperforming XLI by 29.8%",
-        "\u26a1 VALUE OVERRIDE: +1 (23% below target)"
+        "outperforming XLI by 31.7%",
+        "\u26a1 VALUE OVERRIDE: +1 (24% below target)"
       ],
-      "price": 399.5,
-      "rsi14": 59.81464834255152,
-      "pct_above_200ma": -12.438058693678837,
+      "price": 395.485,
+      "rsi14": 58.66661953605206,
+      "pct_above_200ma": -13.14289529429122,
       "value_override": {
         "total_score": 1,
         "base_score_before": 7.5,
         "components": {
           "analyst_target": {
             "score": 1,
-            "reason": "23% below analyst target $521.85"
+            "reason": "24% below analyst target $521.85"
           }
         },
-        "summary": "\u26a1 VALUE OVERRIDE: +1 (23% below target)"
+        "summary": "\u26a1 VALUE OVERRIDE: +1 (24% below target)"
       }
     },
     {
@@ -595,9 +595,9 @@
         "fresh 50-day MA reclaim",
         "yield 145.0%"
       ],
-      "price": 43.33,
-      "rsi14": 48.11852011921238,
-      "pct_above_200ma": -5.792930338839982
+      "price": 43.2,
+      "rsi14": 47.67644087065219,
+      "pct_above_200ma": -6.083894040023052
     },
     {
       "ticker": "BBG",
@@ -795,11 +795,23 @@
         "above 200-day SMA",
         "golden cross (50>200)",
         "fresh 50-day MA reclaim",
-        "yield 240.0%"
+        "yield 240.0%",
+        "\u26a1 VALUE OVERRIDE: +1 (capitulation volume)"
       ],
-      "price": 25.18,
-      "rsi14": 52.271958324019614,
-      "pct_above_200ma": 0.264198951566194
+      "price": 25.15,
+      "rsi14": 42.73053882069315,
+      "pct_above_200ma": 0.1387608674445453,
+      "value_override": {
+        "total_score": 1,
+        "base_score_before": 8.0,
+        "components": {
+          "capitulation": {
+            "score": 1,
+            "reason": "volume 6.7x avg on down day (capitulation)"
+          }
+        },
+        "summary": "\u26a1 VALUE OVERRIDE: +1 (capitulation volume)"
+      }
     },
     {
       "ticker": "DDXCM",
@@ -865,21 +877,21 @@
         "above 200-day SMA",
         "golden cross (50>200)",
         "fresh 50-day MA reclaim",
-        "beating SPY by 15% over 60d",
+        "beating SPY by 18% over 60d",
         "earnings growth 16%",
         "revenue growth 13%",
-        "P/E improving (19.6 < 21.9)",
+        "P/E improving (19.7 < 22.0)",
         "yield 171.0%",
         "ROE 18% (good)",
         "FCF positive ($4.6B)",
         "gross margin 15% (thin)",
         "payout ratio 37% (safe)",
-        "outperforming XLI by 6.4%",
-        "correlated with LHX (0.82)"
+        "outperforming XLI by 5.4%",
+        "correlated with LHX (0.83)"
       ],
-      "price": 375.57,
-      "rsi14": 60.003535183799684,
-      "pct_above_200ma": 6.068598341613758
+      "price": 369.12,
+      "rsi14": 53.569339734233175,
+      "pct_above_200ma": 4.236507190298468
     },
     {
       "ticker": "GGEO",
@@ -905,36 +917,37 @@
     },
     {
       "ticker": "GMED",
-      "score": 6,
+      "score": 3,
       "label": "\ud83d\udfe2 STRONG BUY / ADD",
       "reasons": [
         "above 50-day SMA",
         "below 200-day SMA",
         "death cross (50<200)",
         "fresh 50-day MA reclaim",
+        "15% above 52w low AND falling 30d (falling knife risk)",
         "earnings growth 18%",
         "revenue growth -1%",
-        "P/E improving (14.9 < 19.5)",
+        "P/E improving (14.8 < 19.5)",
         "no dividend",
         "FCF positive ($0.5B)",
         "gross margin 69% (wide moat)",
-        "outperforming XLV by 13.3%",
+        "outperforming XLV by 15.5%",
         "bond mkt -1 (wt 1.25x)",
-        "\u26a1 VALUE OVERRIDE: +1 (16% below target)"
+        "\u26a1 VALUE OVERRIDE: +1 (17% below target)"
       ],
-      "price": 78.15,
-      "rsi14": 59.239985739808006,
-      "pct_above_200ma": -3.4784501590938133,
+      "price": 77.165,
+      "rsi14": 56.33204832374648,
+      "pct_above_200ma": -4.596291414964393,
       "value_override": {
         "total_score": 1,
-        "base_score_before": 5.5,
+        "base_score_before": 3.25,
         "components": {
           "analyst_target": {
             "score": 1,
-            "reason": "16% below analyst target $93.29"
+            "reason": "17% below analyst target $93.29"
           }
         },
-        "summary": "\u26a1 VALUE OVERRIDE: +1 (16% below target)"
+        "summary": "\u26a1 VALUE OVERRIDE: +1 (17% below target)"
       }
     },
     {
@@ -947,18 +960,18 @@
         "golden cross (50>200)",
         "earnings growth 41%",
         "revenue growth 39%",
-        "P/E improving (9.5 < 25.2)",
+        "P/E improving (9.5 < 25.1)",
         "no dividend",
         "PEG 0.62 (attractive)",
         "ROE 216% (excellent)",
         "FCF positive ($0.4B)",
         "gross margin 76% (wide moat)",
-        "outperforming XLV by 5.2%",
+        "outperforming XLV by 10.2%",
         "\u26a1 VALUE OVERRIDE: +1 (16% below target)"
       ],
-      "price": 100.46,
-      "rsi14": 46.66149372775738,
-      "pct_above_200ma": 14.688940782672647,
+      "price": 100.51,
+      "rsi14": 46.85111855420209,
+      "pct_above_200ma": 14.542354802095064,
       "value_override": {
         "total_score": 1,
         "base_score_before": 10.5,
@@ -1045,21 +1058,21 @@
         "below 50-day SMA",
         "below 200-day SMA",
         "death cross (50<200)",
-        "forward EPS up +232% in 90d",
-        "0% above 52w low AND falling 30d (falling knife risk)",
-        "trailing SPY by -67% over 60d",
+        "forward EPS up +270% in 90d",
+        "4% above 52w low AND falling 30d (falling knife risk)",
+        "trailing SPY by -65% over 60d",
         "revenue growth -5%",
         "D/E ratio 200",
         "no dividend",
         "ROE -34% (negative)",
         "FCF negative ($-8.8B)",
         "gross margin 73% (wide moat)",
-        "underperforming XLF by 27.3%",
-        "\u26a1 VALUE OVERRIDE: +4 (76% below target, RSI 34 oversold, P/B 0.94)"
+        "underperforming XLF by 17.5%",
+        "\u26a1 VALUE OVERRIDE: +4 (76% below target, RSI 35 oversold, P/B 0.96)"
       ],
-      "price": 11.825,
-      "rsi14": 33.54429804813826,
-      "pct_above_200ma": -70.12587553921847,
+      "price": 12.05,
+      "rsi14": 35.16811984494578,
+      "pct_above_200ma": -69.44313602178794,
       "value_override": {
         "total_score": 4,
         "base_score_before": 3.0,
@@ -1070,14 +1083,14 @@
           },
           "rsi_oversold": {
             "score": 1,
-            "reason": "RSI 34 oversold territory"
+            "reason": "RSI 35 oversold territory"
           },
           "below_book": {
             "score": 1,
-            "reason": "P/B 0.94 (below book value)"
+            "reason": "P/B 0.96 (below book value)"
           }
         },
-        "summary": "\u26a1 VALUE OVERRIDE: +4 (76% below target, RSI 34 oversold, P/B 0.94)"
+        "summary": "\u26a1 VALUE OVERRIDE: +4 (76% below target, RSI 35 oversold, P/B 0.96)"
       }
     },
     {
@@ -1115,39 +1128,40 @@
     },
     {
       "ticker": "KTOS",
-      "score": 2,
-      "label": "\ud83d\udfe2 BUY / HOLD",
+      "score": 4,
+      "label": "\ud83d\udfe2 STRONG BUY / ADD",
       "reasons": [
         "below 50-day SMA",
         "below 200-day SMA",
         "death cross (50<200)",
-        "trailing SPY by -24% over 60d",
+        "trailing SPY by -17% over 60d",
         "revenue growth 36%",
-        "P/E improving (29.5 < 274.0)",
+        "P/E improving (30.4 < 282.0)",
         "no dividend",
         "ROE 1% (weak)",
         "FCF negative ($-0.1B)",
         "gross margin 23% (thin)",
-        "\u26a1 VALUE OVERRIDE: +2 (54% below target)"
+        "outperforming XLI by 10.0%",
+        "\u26a1 VALUE OVERRIDE: +2 (52% below target)"
       ],
-      "price": 32.715,
-      "rsi14": 49.3825686286213,
-      "pct_above_200ma": -39.20088610782526,
+      "price": 33.925,
+      "rsi14": 53.705149779669405,
+      "pct_above_200ma": -36.61662634170039,
       "value_override": {
         "total_score": 2,
-        "base_score_before": 2.5,
+        "base_score_before": 3.5,
         "components": {
           "analyst_target": {
             "score": 2,
-            "reason": "54% below analyst target $70.88"
+            "reason": "52% below analyst target $70.88"
           }
         },
-        "summary": "\u26a1 VALUE OVERRIDE: +2 (54% below target)"
+        "summary": "\u26a1 VALUE OVERRIDE: +2 (52% below target)"
       }
     },
     {
       "ticker": "LHX",
-      "score": 10,
+      "score": 12,
       "label": "\ud83d\udfe2 STRONG BUY / ADD",
       "reasons": [
         "above 50-day SMA",
@@ -1155,24 +1169,25 @@
         "death cross (50<200)",
         "fresh 50-day MA reclaim",
         "14% above 52w low AND falling 30d (falling knife risk)",
-        "beating SPY by 16% over 60d",
+        "beating SPY by 22% over 60d",
         "earnings growth 33%",
         "revenue growth 7%",
-        "P/E improving (19.4 < 24.7)",
+        "P/E improving (19.6 < 24.9)",
         "yield 188.0%",
-        "PEG 0.74 (attractive)",
-        "FCF yield 7.0% (strong)",
+        "PEG 0.75 (attractive)",
+        "FCF yield 6.9% (strong)",
         "gross margin 26% (thin)",
         "payout ratio 46% (safe)",
+        "outperforming XLI by 4.9%",
         "\u26a1 VALUE OVERRIDE: +1 (19% below target)",
-        "correlated with GD (0.82)"
+        "correlated with GD (0.83)"
       ],
-      "price": 265.48,
-      "rsi14": 53.82446478954409,
-      "pct_above_200ma": -8.247186186273101,
+      "price": 265.935,
+      "rsi14": 54.31481543540278,
+      "pct_above_200ma": -7.921731307589493,
       "value_override": {
         "total_score": 1,
-        "base_score_before": 10.5,
+        "base_score_before": 11.5,
         "components": {
           "analyst_target": {
             "score": 1,
@@ -1209,25 +1224,62 @@
       "score": 8,
       "label": "\ud83d\udfe2 STRONG BUY / ADD",
       "reasons": [
-        "MACD bearish crossover",
         "above 50-day SMA",
         "above 200-day SMA",
         "golden cross (50>200)",
-        "beating SPY by 23% over 60d",
+        "beating SPY by 27% over 60d",
         "earnings growth 15%",
         "revenue growth 11%",
-        "P/E improving (18.2 < 21.6)",
+        "P/E improving (18.1 < 21.4)",
         "D/E ratio 204",
         "yield 236.0%",
         "ROE 80% (excellent)",
         "FCF positive ($5.6B)",
         "gross margin 12% (thin)",
         "payout ratio 49% (safe)",
-        "outperforming XLI by 5.6%"
+        "outperforming XLI by 6.4%"
       ],
-      "price": 607.55,
-      "rsi14": 53.63746421548444,
-      "pct_above_200ma": 8.782954549879962
+      "price": 603.19,
+      "rsi14": 51.34915627077304,
+      "pct_above_200ma": 8.058775310292338
+    },
+    {
+      "ticker": "LUNR",
+      "score": 2,
+      "label": "\ud83d\udfe2 BUY / HOLD",
+      "reasons": [
+        "below 50-day SMA",
+        "below 200-day SMA",
+        "death cross (50<200)",
+        "forward EPS DOWN -14% in 90d (deteriorating)",
+        "4% above 52w low AND falling 30d (falling knife risk)",
+        "trailing SPY by -34% over 60d",
+        "revenue growth 414%",
+        "no dividend",
+        "ROE -28% (negative)",
+        "FCF positive ($0.0B)",
+        "gross margin 20% (thin)",
+        "underperforming XLI by 20.7%",
+        "\u26a1 VALUE OVERRIDE: +3 (63% below target, RSI 39 oversold)"
+      ],
+      "price": 9.0,
+      "rsi14": 39.43413686800035,
+      "pct_above_200ma": -51.4082168705272,
+      "value_override": {
+        "total_score": 3,
+        "base_score_before": 2.0,
+        "components": {
+          "analyst_target": {
+            "score": 2,
+            "reason": "63% below analyst target $24.27"
+          },
+          "rsi_oversold": {
+            "score": 1,
+            "reason": "RSI 39 oversold territory"
+          }
+        },
+        "summary": "\u26a1 VALUE OVERRIDE: +3 (63% below target, RSI 39 oversold)"
+      }
     },
     {
       "ticker": "MMSM",
@@ -1274,8 +1326,8 @@
         "no dividend"
       ],
       "price": 30.195,
-      "rsi14": 39.70036253772031,
-      "pct_above_200ma": -2.0630176396846713
+      "rsi14": 39.70036253889554,
+      "pct_above_200ma": -2.0886617243517738
     },
     {
       "ticker": "NNVDA",
@@ -1293,24 +1345,25 @@
       "score": 6,
       "label": "\ud83d\udfe2 STRONG BUY / ADD",
       "reasons": [
+        "MACD bearish crossover",
         "above 50-day SMA",
         "above 200-day SMA",
         "death cross (50<200)",
-        "beating SPY by 18% over 60d",
+        "beating SPY by 23% over 60d",
         "earnings growth 3%",
         "revenue growth 7%",
-        "forward P/E (18.9) > trailing (17.9)",
-        "yield 174.0%",
-        "PEG 6.17 (expensive)",
+        "forward P/E (19.2) > trailing (18.1)",
+        "yield 172.0%",
+        "PEG 6.26 (expensive)",
         "ROE 26% (excellent)",
         "FCF positive ($3.1B)",
         "gross margin 20% (thin)",
         "payout ratio 30% (safe)",
-        "outperforming XLI by 7.6%"
+        "outperforming XLI by 8.1%"
       ],
-      "price": 572.89,
-      "rsi14": 59.92955617842183,
-      "pct_above_200ma": 1.3731891988688667
+      "price": 572.35,
+      "rsi14": 59.03639001373505,
+      "pct_above_200ma": 1.4419341300044928
     },
     {
       "ticker": "OONC",
@@ -1328,73 +1381,70 @@
       "score": 16,
       "label": "\ud83d\udfe2 STRONG BUY / ADD",
       "reasons": [
-        "above 50-day SMA",
+        "below 50-day SMA",
         "above 200-day SMA",
         "golden cross (50>200)",
-        "15% above 200d MA (extended)",
-        "fresh 50-day MA reclaim",
         "forward EPS up +10% in 90d",
         "earnings growth 144%",
         "revenue growth 96%",
-        "P/E improving (71.3 < 121.8)",
+        "P/E improving (70.5 < 120.4)",
         "no dividend",
-        "PEG 0.84 (attractive)",
+        "PEG 0.83 (attractive)",
         "ROE 41% (excellent)",
         "FCF positive ($2.7B)",
         "gross margin 85% (wide moat)",
-        "outperforming XLK by 15.3%",
-        "\u26a1 VALUE OVERRIDE: +1 (19% below target)"
+        "outperforming XLK by 18.8%",
+        "\u26a1 VALUE OVERRIDE: +1 (20% below target)"
       ],
-      "price": 181.365,
-      "rsi14": 54.464639309848465,
-      "pct_above_200ma": 15.465383781622638,
+      "price": 179.09,
+      "rsi14": 52.63246073576518,
+      "pct_above_200ma": 13.913541409423269,
       "value_override": {
         "total_score": 1,
-        "base_score_before": 16.5,
+        "base_score_before": 15.5,
         "components": {
           "analyst_target": {
             "score": 1,
-            "reason": "19% below analyst target $223.06"
+            "reason": "20% below analyst target $223.06"
           }
         },
-        "summary": "\u26a1 VALUE OVERRIDE: +1 (19% below target)"
+        "summary": "\u26a1 VALUE OVERRIDE: +1 (20% below target)"
       }
     },
     {
       "ticker": "PODD",
-      "score": 3,
+      "score": 4,
       "label": "\ud83d\udfe2 STRONG BUY / ADD",
       "reasons": [
-        "MACD bullish crossover",
         "below 50-day SMA",
         "below 200-day SMA",
         "death cross (50<200)",
-        "7% above 52w low AND falling 30d (falling knife risk)",
+        "8% above 52w low AND falling 30d (falling knife risk)",
         "earnings growth 64%",
         "revenue growth 19%",
-        "P/E improving (17.4 < 22.4)",
+        "P/E improving (17.5 < 22.7)",
         "no dividend",
-        "PEG 0.35 (attractive)",
+        "PEG 0.36 (attractive)",
         "ROE 29% (excellent)",
         "FCF positive ($0.1B)",
         "gross margin 72% (wide moat)",
-        "underperforming XLV by 3.8%",
+        "outperforming XLV by 2.9%",
         "bond mkt -1 (wt 1.25x)",
-        "\u26a1 VALUE OVERRIDE: +1 (20% below target)"
+        "\u26a1 VALUE OVERRIDE: +1 (19% below target)"
       ],
-      "price": 139.02,
-      "rsi14": 49.59520655252385,
-      "pct_above_200ma": -13.974515677358635,
+      "price": 140.67,
+      "rsi14": 52.121254723341735,
+      "pct_above_200ma": -12.665788792388947,
       "value_override": {
         "total_score": 1,
-        "base_score_before": 2.75,
+        "base_score_before": 4.25,
         "components": {
           "analyst_target": {
             "score": 1,
-            "reason": "20% below analyst target $173.70"
+            "reason": "19% below analyst target $172.71"
           }
         },
-        "summary": "\u26a1 VALUE OVERRIDE: +1 (20% below target)"
+        "summary": "\u26a1 VALUE OVERRIDE: +1 (19% below target)"
       }
     },
     {
@@ -1450,7 +1500,7 @@
         "below 200-day SMA",
         "death cross (50<200)",
         "forward EPS DOWN -48% in 90d (deteriorating)",
-        "17% above 52w low AND falling 30d (falling knife risk)",
+        "9% above 52w low AND falling 30d (falling knife risk)",
         "trailing SPY by -63% over 60d",
         "revenue growth 22%",
         "no dividend",
@@ -1458,29 +1508,67 @@
         "FCF negative ($-0.2B)",
         "gross margin 9% (thin)",
         "underperforming XLI by 43.9%",
-        "\u26a1 VALUE OVERRIDE: +4 (73% below target, RSI 34 oversold, P/B 0.72)"
+        "\u26a1 VALUE OVERRIDE: +4 (75% below target, RSI 32 oversold, P/B 0.66)"
       ],
-      "price": 2.015,
-      "rsi14": 33.928474198223,
-      "pct_above_200ma": -77.37302505249683,
+      "price": 1.88,
+      "rsi14": 32.14872446338359,
+      "pct_above_200ma": -78.74715616035722,
       "value_override": {
         "total_score": 4,
         "base_score_before": 0.0,
         "components": {
           "analyst_target": {
             "score": 2,
-            "reason": "73% below analyst target $7.39"
+            "reason": "75% below analyst target $7.39"
           },
           "rsi_oversold": {
             "score": 1,
-            "reason": "RSI 34 oversold territory"
+            "reason": "RSI 32 oversold territory"
           },
           "below_book": {
             "score": 1,
-            "reason": "P/B 0.72 (below book value)"
+            "reason": "P/B 0.66 (below book value)"
           }
         },
-        "summary": "\u26a1 VALUE OVERRIDE: +4 (73% below target, RSI 34 oversold, P/B 0.72)"
+        "summary": "\u26a1 VALUE OVERRIDE: +4 (75% below target, RSI 32 oversold, P/B 0.66)"
+      }
+    },
+    {
+      "ticker": "RDW",
+      "score": 4,
+      "label": "\ud83d\udfe2 STRONG BUY / ADD",
+      "reasons": [
+        "below 50-day SMA",
+        "below 200-day SMA",
+        "death cross (50<200)",
+        "forward EPS up +19% in 90d",
+        "10% above 52w low AND falling 30d (falling knife risk)",
+        "trailing SPY by -37% over 60d",
+        "revenue growth 5%",
+        "no dividend",
+        "ROE -17% (negative)",
+        "FCF negative ($-0.1B)",
+        "gross margin 24% (thin)",
+        "underperforming XLI by 9.0%",
+        "\u26a1 VALUE OVERRIDE: +3 (45% below target, P/B 0.97)"
+      ],
+      "price": 6.225,
+      "rsi14": 40.14956103852234,
+      "pct_above_200ma": -41.24836604391507,
+      "value_override": {
+        "total_score": 3,
+        "base_score_before": 4.0,
+        "components": {
+          "analyst_target": {
+            "score": 2,
+            "reason": "45% below analyst target $11.42"
+          },
+          "below_book": {
+            "score": 1,
+            "reason": "P/B 0.97 (below book value)"
+          }
+        },
+        "summary": "\u26a1 VALUE OVERRIDE: +3 (45% below target, P/B 0.97)"
       }
     },
     {
@@ -1536,20 +1624,20 @@
         "above 200-day SMA",
         "golden cross (50>200)",
         "fresh 50-day MA reclaim",
-        "beating SPY by 15% over 60d",
+        "beating SPY by 18% over 60d",
         "earnings growth 34%",
         "revenue growth 11%",
-        "P/E improving (25.6 < 33.6)",
+        "P/E improving (25.4 < 33.4)",
         "yield 142.0%",
-        "PEG 0.99 (attractive)",
+        "PEG 0.98 (attractive)",
         "FCF positive ($8.3B)",
         "gross margin 21% (thin)",
         "payout ratio 46% (safe)",
-        "outperforming XLI by 7.4%"
+        "outperforming XLI by 8.2%"
       ],
-      "price": 206.4,
-      "rsi14": 62.441318091391246,
-      "pct_above_200ma": 6.371204840714421
+      "price": 204.66,
+      "rsi14": 58.65039439645339,
+      "pct_above_200ma": 5.491773048877712
     },
     {
       "ticker": "SHOP",
@@ -1559,22 +1647,22 @@
         "above 50-day SMA",
         "above 200-day SMA",
         "golden cross (50>200)",
-        "24% above 200d MA (extended)",
+        "27% above 200d MA (extended)",
         "fresh 50-day MA reclaim",
-        "beating SPY by 28% over 60d",
+        "beating SPY by 25% over 60d",
         "earnings growth 80%",
         "revenue growth 32%",
-        "P/E improving (66.8 < 101.1)",
+        "P/E improving (68.6 < 103.8)",
         "no dividend",
         "ROE 17% (good)",
         "FCF positive ($1.6B)",
         "gross margin 47% (wide moat)",
-        "outperforming XLK by 19.4%",
+        "outperforming XLK by 21.6%",
         "bond mkt -1 (wt 1.25x)"
       ],
-      "price": 164.71,
-      "rsi14": 62.91686234002389,
-      "pct_above_200ma": 24.339838571847004
+      "price": 169.16,
+      "rsi14": 65.32099710594328,
+      "pct_above_200ma": 27.462637533210653
     },
     {
       "ticker": "SS",
@@ -1677,30 +1765,31 @@
     },
     {
       "ticker": "TXT",
-      "score": 6,
+      "score": 7,
       "label": "\ud83d\udfe2 STRONG BUY / ADD",
       "reasons": [
         "below 50-day SMA",
         "below 200-day SMA",
         "death cross (50<200)",
+        "30d vol 74% of 1y",
         "forward EPS DOWN -10% in 90d",
         "10% above 52w low AND falling 30d (falling knife risk)",
         "earnings growth 19%",
         "revenue growth 4%",
-        "P/E improving (12.4 < 14.7)",
+        "P/E improving (12.3 < 14.5)",
         "yield 10.0%",
-        "PEG 0.77 (attractive)",
+        "PEG 0.76 (attractive)",
         "FCF yield 5.5% (strong)",
         "gross margin 18% (thin)",
         "payout ratio 1% (safe)",
         "\u26a1 VALUE OVERRIDE: +1 (21% below target)"
       ],
-      "price": 80.415,
-      "rsi14": 44.18603989324145,
-      "pct_above_200ma": -7.016918550046691,
+      "price": 80.355,
+      "rsi14": 43.90067417152415,
+      "pct_above_200ma": -6.979517087615562,
       "value_override": {
         "total_score": 1,
-        "base_score_before": 6.0,
+        "base_score_before": 7.0,
         "components": {
           "analyst_target": {
             "score": 1,
@@ -1721,28 +1810,28 @@
         "30d vol 71% of 1y",
         "earnings growth -6%",
         "revenue growth 21%",
-        "P/E improving (14.1 < 38.7)",
+        "P/E improving (14.3 < 39.1)",
         "no dividend",
         "PEG N/A (negative growth)",
         "ROE 4% (weak)",
         "FCF yield 6.8% (strong)",
         "gross margin 69% (wide moat)",
         "bond mkt -1 (wt 1.25x)",
-        "\u26a1 VALUE OVERRIDE: +1 (23% below target)"
+        "\u26a1 VALUE OVERRIDE: +1 (24% below target)"
       ],
-      "price": 27.0,
-      "rsi14": 45.82523376497148,
-      "pct_above_200ma": 11.808649848437152,
+      "price": 26.56,
+      "rsi14": 42.777327328702825,
+      "pct_above_200ma": 9.98088999219451,
       "value_override": {
         "total_score": 1,
         "base_score_before": 7.0,
         "components": {
           "analyst_target": {
             "score": 1,
-            "reason": "23% below analyst target $34.91"
+            "reason": "24% below analyst target $34.91"
           }
         },
-        "summary": "\u26a1 VALUE OVERRIDE: +1 (23% below target)"
+        "summary": "\u26a1 VALUE OVERRIDE: +1 (24% below target)"
       }
     },
     {
@@ -1794,26 +1883,26 @@
         "no dividend",
         "ROE -43% (negative)",
         "FCF negative ($-1.9B)",
-        "underperforming XLK by 21.1%",
-        "\u26a1 VALUE OVERRIDE: +3 (58% below target, RSI 34 oversold)"
+        "underperforming XLK by 12.3%",
+        "\u26a1 VALUE OVERRIDE: +3 (59% below target, RSI 33 oversold)"
       ],
-      "price": 23.29,
-      "rsi14": 33.56656215665883,
-      "pct_above_200ma": -65.2756552375017,
+      "price": 23.015,
+      "rsi14": 33.09002397110423,
+      "pct_above_200ma": -65.5216839620027,
       "value_override": {
         "total_score": 3,
         "base_score_before": -2.0,
         "components": {
           "analyst_target": {
             "score": 2,
-            "reason": "58% below analyst target $55.68"
+            "reason": "59% below analyst target $55.68"
           },
           "rsi_oversold": {
             "score": 1,
-            "reason": "RSI 34 oversold territory"
+            "reason": "RSI 33 oversold territory"
           }
         },
-        "summary": "\u26a1 VALUE OVERRIDE: +3 (58% below target, RSI 34 oversold)"
+        "summary": "\u26a1 VALUE OVERRIDE: +3 (59% below target, RSI 33 oversold)"
       }
     },
     {
@@ -1827,77 +1916,9 @@
         "7% above 52w low AND falling 30d (falling knife risk)",
         "no dividend"
       ],
-      "price": 28.51,
-      "rsi14": 40.82351994273719,
-      "pct_above_200ma": -10.942012348166436
-    },
-    {
-      "ticker": "LUNR",
-      "score": -3,
-      "label": "\ud83d\udd34 SELL / TRIM",
-      "reasons": [
-        "below 50-day SMA",
-        "below 200-day SMA",
-        "death cross (50<200)",
-        "forward EPS DOWN -14% in 90d (deteriorating)",
-        "8% above 52w low AND falling 30d (falling knife risk)",
-        "trailing SPY by -32% over 60d",
-        "revenue growth 414%",
-        "no dividend",
-        "ROE -28% (negative)",
-        "FCF positive ($0.0B)",
-        "gross margin 20% (thin)",
-        "underperforming XLI by 25.1%",
-        "\u26a1 VALUE OVERRIDE: +2 (62% below target)"
-      ],
-      "price": 9.34,
-      "rsi14": 41.32898993654056,
-      "pct_above_200ma": -49.69827040680312,
-      "value_override": {
-        "total_score": 2,
-        "base_score_before": 0.0,
-        "components": {
-          "analyst_target": {
-            "score": 2,
-            "reason": "62% below analyst target $24.27"
-          }
-        },
-        "summary": "\u26a1 VALUE OVERRIDE: +2 (62% below target)"
-      }
-    },
-    {
-      "ticker": "RDW",
-      "score": -3,
-      "label": "\ud83d\udd34 SELL / TRIM",
-      "reasons": [
-        "below 50-day SMA",
-        "below 200-day SMA",
-        "death cross (50<200)",
-        "forward EPS up +19% in 90d",
-        "15% above 52w low AND falling 30d (falling knife risk)",
-        "trailing SPY by -36% over 60d",
-        "revenue growth 5%",
-        "no dividend",
-        "ROE -17% (negative)",
-        "FCF negative ($-0.1B)",
-        "gross margin 24% (thin)",
-        "underperforming XLI by 13.2%",
-        "\u26a1 VALUE OVERRIDE: +2 (44% below target)"
-      ],
-      "price": 6.475,
-      "rsi14": 42.255242533587136,
-      "pct_above_200ma": -38.99164256169146,
-      "value_override": {
-        "total_score": 2,
-        "base_score_before": 2.0,
-        "components": {
-          "analyst_target": {
-            "score": 2,
-            "reason": "44% below analyst target $11.64"
-          }
-        },
-        "summary": "\u26a1 VALUE OVERRIDE: +2 (44% below target)"
-      }
+      "price": 28.3,
+      "rsi14": 39.579190213150646,
+      "pct_above_200ma": -11.567474329568968
     }
   ],
   "portfolio_signals": {
@@ -1949,11 +1970,11 @@
         "label": "\ud83d\udfe2 STRONG BUY / ADD"
       },
       "KTOS": {
-        "score": 2,
-        "label": "\ud83d\udfe2 BUY / HOLD"
+        "score": 4,
+        "label": "\ud83d\udfe2 STRONG BUY / ADD"
       },
       "LHX": {
-        "score": 10,
+        "score": 12,
         "label": "\ud83d\udfe2 STRONG BUY / ADD"
       },
       "LMT": {
@@ -1961,8 +1982,8 @@
         "label": "\ud83d\udfe2 STRONG BUY / ADD"
       },
       "LUNR": {
-        "score": -3,
-        "label": "\ud83d\udd34 SELL / TRIM"
+        "score": 2,
+        "label": "\ud83d\udfe2 BUY / HOLD"
       },
       "NOC": {
         "score": 6,
@@ -1977,25 +1998,25 @@
         "label": "\u26aa HOLD"
       },
       "RDW": {
-        "score": -3,
-        "label": "\ud83d\udd34 SELL / TRIM"
+        "score": 4,
+        "label": "\ud83d\udfe2 STRONG BUY / ADD"
       },
       "RTX": {
         "score": 11,
         "label": "\ud83d\udfe2 STRONG BUY / ADD"
       },
       "TXT": {
-        "score": 6,
+        "score": 7,
         "label": "\ud83d\udfe2 STRONG BUY / ADD"
       }
     },
     "Innovation Fund": {
       "GMED": {
-        "score": 6,
+        "score": 3,
         "label": "\ud83d\udfe2 STRONG BUY / ADD"
       },
       "PODD": {
-        "score": 3,
+        "score": 4,
         "label": "\ud83d\udfe2 STRONG BUY / ADD"
       },
       "SHOP": {
@@ -2013,12 +2034,12 @@
   "concentration": [],
   "bond_signals": {
     "yield_curve": {
-      "two_year": 4.78,
-      "ten_year": 4.93,
-      "spread": 0.15,
-      "spread_1mo_ago": 0.32,
-      "spread_change": -0.17,
-      "date": "2026-12-10",
+      "two_year": 4.74,
+      "ten_year": 4.88,
+      "spread": 0.14,
+      "spread_1mo_ago": 0.25,
+      "spread_change": -0.11,
+      "date": "2026-12-11",
       "assessment": "Flat \u2014 neutral"
     },
     "credit_spreads": {
@@ -2030,10 +2051,10 @@
       "assessment": "Stable (380bps) \u2014 neutral"
     },
     "ten_year": {
-      "current": 4.93,
-      "prev": 4.88,
-      "change_bps": 5.0,
-      "date": "2026-12-10",
+      "current": 4.88,
+      "prev": 4.98,
+      "change_bps": -10.0,
+      "date": "2026-12-11",
       "assessment": "High/rising \u2014 bearish"
     },
     "scores": {
@@ -2052,17 +2073,7 @@
         {
           "ticker": "WAY",
           "score": 7,
-          "value": 14769.0,
-          "position_size": {
-            "category": "full",
-            "range": "12-15%"
-          },
-          "label": "\ud83d\udfe2 STRONG BUY / ADD"
-        },
-        {
-          "ticker": "GMED",
-          "score": 6,
-          "value": 11097.300000000001,
+          "value": 14528.32,
           "position_size": {
             "category": "full",
             "range": "12-15%"
@@ -2071,8 +2082,18 @@
         },
         {
           "ticker": "PODD",
+          "score": 4,
+          "value": 11394.269999999999,
+          "position_size": {
+            "category": "standard",
+            "range": "8-12%"
+          },
+          "label": "\ud83d\udfe2 STRONG BUY / ADD"
+        },
+        {
+          "ticker": "GMED",
           "score": 3,
-          "value": 11260.62,
+          "value": 10957.43,
           "position_size": {
             "category": "standard",
             "range": "8-12%"
@@ -2083,39 +2104,25 @@
       "trim_recommendations": [],
       "swap_recommendations": [
         {
-          "sell": "PODD",
+          "sell": "GMED",
           "sell_score": 3,
           "buy": "SHOP",
           "buy_score": 8,
           "score_diff": 5
         },
         {
-          "sell": "PODD",
+          "sell": "GMED",
           "sell_score": 3,
           "buy": "WAY",
           "buy_score": 7,
           "score_diff": 4
         },
         {
-          "sell": "PODD",
+          "sell": "GMED",
           "sell_score": 3,
           "buy": "WAY",
           "buy_score": 7,
           "score_diff": 4
-        },
-        {
-          "sell": "PODD",
-          "sell_score": 3,
-          "buy": "GMED",
-          "buy_score": 6,
-          "score_diff": 3
-        },
-        {
-          "sell": "PODD",
-          "sell_score": 3,
-          "buy": "GMED",
-          "buy_score": 6,
-          "score_diff": 3
         }
       ]
     },
@@ -2127,7 +2134,7 @@
         {
           "ticker": "DDV",
           "score": 8,
-          "value": 11935.32,
+          "value": 11921.099999999999,
           "position_size": {
             "category": "full",
             "range": "12-15%"
@@ -2146,7 +2153,17 @@
         {
           "ticker": "GD",
           "score": 12,
-          "value": 13520.52,
+          "value": 13288.32,
+          "position_size": {
+            "category": "full",
+            "range": "12-15%"
+          },
+          "label": "\ud83d\udfe2 STRONG BUY / ADD"
+        },
+        {
+          "ticker": "LHX",
+          "score": 12,
+          "value": 12764.880000000001,
           "position_size": {
             "category": "full",
             "range": "12-15%"
@@ -2156,17 +2173,7 @@
         {
           "ticker": "RTX",
           "score": 11,
-          "value": 12590.4,
-          "position_size": {
-            "category": "full",
-            "range": "12-15%"
-          },
-          "label": "\ud83d\udfe2 STRONG BUY / ADD"
-        },
-        {
-          "ticker": "LHX",
-          "score": 10,
-          "value": 12743.04,
+          "value": 12484.26,
           "position_size": {
             "category": "full",
             "range": "12-15%"
@@ -2176,7 +2183,17 @@
         {
           "ticker": "AXON",
           "score": 8,
-          "value": 15181.0,
+          "value": 15028.43,
+          "position_size": {
+            "category": "full",
+            "range": "12-15%"
+          },
+          "label": "\ud83d\udfe2 STRONG BUY / ADD"
+        },
+        {
+          "ticker": "TXT",
+          "score": 7,
+          "value": 11972.895,
           "position_size": {
             "category": "full",
             "range": "12-15%"
@@ -2186,17 +2203,7 @@
         {
           "ticker": "NOC",
           "score": 6,
-          "value": 14322.25,
-          "position_size": {
-            "category": "full",
-            "range": "12-15%"
-          },
-          "label": "\ud83d\udfe2 STRONG BUY / ADD"
-        },
-        {
-          "ticker": "TXT",
-          "score": 6,
-          "value": 11981.835000000001,
+          "value": 14308.75,
           "position_size": {
             "category": "full",
             "range": "12-15%"
@@ -2207,53 +2214,53 @@
       "trim_recommendations": [],
       "swap_recommendations": [
         {
-          "sell": "TXT",
+          "sell": "NOC",
           "sell_score": 6,
           "buy": "PLTR",
           "buy_score": 16,
           "score_diff": 10
         },
         {
-          "sell": "TXT",
+          "sell": "NOC",
           "sell_score": 6,
           "buy": "GD",
           "buy_score": 12,
           "score_diff": 6
         },
         {
-          "sell": "TXT",
+          "sell": "NOC",
+          "sell_score": 6,
+          "buy": "LHX",
+          "buy_score": 12,
+          "score_diff": 6
+        },
+        {
+          "sell": "NOC",
           "sell_score": 6,
           "buy": "GD",
           "buy_score": 12,
           "score_diff": 6
         },
         {
-          "sell": "TXT",
+          "sell": "NOC",
+          "sell_score": 6,
+          "buy": "LHX",
+          "buy_score": 12,
+          "score_diff": 6
+        },
+        {
+          "sell": "NOC",
           "sell_score": 6,
           "buy": "RTX",
           "buy_score": 11,
           "score_diff": 5
         },
         {
-          "sell": "TXT",
+          "sell": "NOC",
           "sell_score": 6,
           "buy": "RTX",
           "buy_score": 11,
           "score_diff": 5
-        },
-        {
-          "sell": "TXT",
-          "sell_score": 6,
-          "buy": "LHX",
-          "buy_score": 10,
-          "score_diff": 4
-        },
-        {
-          "sell": "TXT",
-          "sell_score": 6,
-          "buy": "LHX",
-          "buy_score": 10,
-          "score_diff": 4
         }
       ]
     },
